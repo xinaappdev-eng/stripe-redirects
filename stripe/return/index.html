@@ -1,0 +1,13 @@
+﻿<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>Onboarding complete</title></head>
+<body>
+  <h1>Onboarding complete</h1>
+  <p>You can now close this window and return to the app.</p>
+  <pre id="q"></pre>
+  <script>
+    const params = Object.fromEntries(new URLSearchParams(location.search));
+    document.getElementById('q').textContent = JSON.stringify(params, null, 2);
+  </script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+﻿<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>Onboarding interrupted</title></head>
+<body>
+  <h1>Onboarding interrupted</h1>
+  <p>Return to the app to continue onboarding.</p>
+  <a id="continue" href="#">Continue</a>
+  <script>
+    const params = new URLSearchParams(location.search);
+    document.getElementById('continue').href = '/';
+    console.log('redirect params', Object.fromEntries(params));
+  </script>
+</body>
+</html>
